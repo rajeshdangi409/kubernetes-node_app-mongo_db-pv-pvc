@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mongo-config
+data:
+  MONGO_HOST: "service-mongodb"  # MongoDB service ka naam
+  MONGO_PORT: "27017"            # MongoDB ka port
